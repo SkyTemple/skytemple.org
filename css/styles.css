@@ -102,6 +102,10 @@ img {
     font-size: 1.5em;
 }
 
+.btn.main-btn {
+	width: 170px;
+}
+
 b {
     font-weight: 300;
 }
